@@ -1,0 +1,60 @@
+============================================================
+DATASET SUMMARY REPORT
+Generated: 2026-06-22 13:19:19
+============================================================
+
+Dataset Shape: 7,043 rows x 21 columns
+
+----------------------------------------
+COLUMN DATA TYPES
+----------------------------------------
+customerID              str
+gender                  str
+SeniorCitizen         int64
+Partner                 str
+Dependents              str
+tenure                int64
+PhoneService            str
+MultipleLines           str
+InternetService         str
+Contract                str
+PaperlessBilling        str
+PaymentMethod           str
+OnlineSecurity          str
+OnlineBackup            str
+DeviceProtection        str
+TechSupport             str
+StreamingTV             str
+StreamingMovies         str
+MonthlyCharges      float64
+TotalCharges        float64
+Churn                   str
+
+----------------------------------------
+STATISTICAL SUMMARY (NUMERICAL)
+----------------------------------------
+       SeniorCitizen       tenure  MonthlyCharges  TotalCharges
+count    7043.000000  7043.000000     7043.000000   7043.000000
+mean        0.159875    26.533863       89.828181   2379.247524
+std         0.366516    22.199525       34.475818   2318.680604
+min         0.000000     1.000000       18.030000     16.820000
+25%         0.000000     8.000000       49.630000    607.240000
+50%         0.000000    20.000000      107.870000   1563.060000
+75%         0.000000    40.000000      120.000000   3386.445000
+max         1.000000    72.000000      120.000000   9498.350000
+
+----------------------------------------
+FIRST 10 ROWS
+----------------------------------------
+   customerID  gender  SeniorCitizen Partner Dependents  tenure PhoneService     MultipleLines InternetService        Contract PaperlessBilling              PaymentMethod       OnlineSecurity         OnlineBackup     DeviceProtection          TechSupport          StreamingTV      StreamingMovies  MonthlyCharges  TotalCharges Churn
+0  CUST-00001    Male              0      No         No      72           No                No              No  Month-to-month              Yes           Electronic check  No internet service  No internet service  No internet service  No internet service  No internet service  No internet service           29.21       2156.72    No
+1  CUST-00002  Female              1     Yes         No      72          Yes                No             DSL  Month-to-month              Yes           Electronic check                  Yes                   No                   No                  Yes                  Yes                   No          102.56       7378.87    No
+2  CUST-00003  Female              0     Yes        Yes       8          Yes               Yes              No  Month-to-month              Yes    Credit card (automatic)  No internet service  No internet service  No internet service  No internet service  No internet service  No internet service           43.43        323.88    No
+3  CUST-00004  Female              0      No         No      33          Yes  No phone service     Fiber optic        Two year              Yes               Mailed check                   No                   No                   No                   No                   No                  Yes          118.38       4176.09    No
+4  CUST-00005    Male              0      No         No      55          Yes               Yes             DSL        Two year               No  Bank transfer (automatic)                  Yes                   No                  Yes                   No                   No                   No           72.94       3823.86    No
+5  CUST-00006    Male              0     Yes         No       7          Yes  No phone service     Fiber optic        One year               No    Credit card (automatic)                  Yes                   No                   No                  Yes                   No                   No          120.00        773.53    No
+6  CUST-00007    Male              0     Yes        Yes       6          Yes               Yes     Fiber optic        One year              Yes           Electronic check                   No                   No                   No                   No                  Yes                  Yes          113.47        725.86    No
+7  CUST-00008  Female              1      No         No       1           No               Yes             DSL  Month-to-month              Yes           Electronic check                   No                   No                   No                  Yes                   No                  Yes           82.56         88.58   Yes
+8  CUST-00009  Female              0      No         No      15          Yes                No             DSL  Month-to-month               No           Electronic check                   No                   No                   No                   No                  Yes                  Yes          120.00       1637.33   Yes
+9  CUST-00010  Female              1      No        Yes      68          Yes                No     Fiber optic  Month-to-month               No    Credit card (automatic)                  Yes                   No                   No                  Yes                   No                   No          120.00       8873.50   Yes
+

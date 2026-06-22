@@ -1,0 +1,11 @@
+# =============================================================================
+# Telecom Customer Churn Analysis - Dependencies
+# =============================================================================
+# Install: pip install -r requirements.txt
+# Python Version: 3.8+
+
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+scikit-learn>=1.0.0

@@ -1,0 +1,81 @@
+============================================================
+CUSTOMER CHURN BUSINESS INSIGHTS REPORT
+Generated: 2026-06-22 13:19:33
+============================================================
+
+1. EXECUTIVE SUMMARY
+----------------------------------------
+Total Customers Analyzed: 7,043
+Customers Who Churned:    3,541 (50.3%)
+Customers Who Stayed:     3,502 (49.7%)
+Best Performing Model:    Logistic Regression
+Model F1 Score:           0.6763
+
+2. TOP CHURN DRIVERS (Feature Importance Ranking)
+----------------------------------------
+
+The following features are the top 10 predictors of customer churn:
+
+  1. MonthlyCharges (Importance: 0.6962)
+     Customers paying higher monthly charges are more sensitive to price and more likely to churn. This indicates that high-value customers need additional perceived value through premium support, loyalty perks, or bundling.
+
+  2. Contract (Importance: 0.6666)
+     Customers on month-to-month contracts have the highest churn rate because they are not locked into long-term commitments. They can leave anytime without penalties. Offering annual or bi-annual contracts with discounts can significantly reduce churn.
+
+  3. tenure (Importance: 0.2651)
+     New customers (low tenure) are much more likely to churn than long-standing customers. This suggests a critical "onboarding window" in the first 6-12 months where targeted retention efforts are most impactful.
+
+  4. AvgChargePerMonth (Importance: 0.2063)
+     AvgChargePerMonth is a statistically significant predictor of churn. Further business analysis is recommended to understand the underlying drivers.
+
+  5. InternetService (Importance: 0.1707)
+     Fiber optic customers show higher churn despite paying for premium service. This may indicate service quality issues (outages, slow speeds) or strong competitor offers in the fiber segment.
+
+  6. ServiceCount (Importance: 0.0664)
+     ServiceCount is a statistically significant predictor of churn. Further business analysis is recommended to understand the underlying drivers.
+
+  7. PaperlessBilling (Importance: 0.0604)
+     PaperlessBilling is a statistically significant predictor of churn. Further business analysis is recommended to understand the underlying drivers.
+
+  8. IsShortTenure (Importance: 0.0592)
+     IsShortTenure is a statistically significant predictor of churn. Further business analysis is recommended to understand the underlying drivers.
+
+  9. TotalCharges (Importance: 0.0583)
+     Total charges reflect the customer's lifetime value. Lower total charges correlate with higher churn, reinforcing that newer customers are at greater risk.
+
+  10. TechSupport (Importance: 0.0580)
+     Customers who do not subscribe to tech support are more likely to churn. Access to technical support improves customer satisfaction and loyalty.
+
+3. BUSINESS RECOMMENDATIONS
+----------------------------------------
+
+  1. Promote Long-Term Contracts: Offer incentives (discounts, free months) for customers to switch from month-to-month to 1-year or 2-year contracts. This single change has the highest impact on reducing churn.
+
+  2. Improve Onboarding for New Customers: Implement a 90-day onboarding program with proactive check-ins, setup assistance, and educational content to build habit and satisfaction early in the customer journey.
+
+  3. Enhance Fiber Optic Service Quality: Investigate and resolve issues specific to fiber optic customers. Consider price adjustments or value-added services to retain this segment.
+
+  4. Bundle Security & Tech Support: Promote online security and tech support as free or low-cost add-ons during the onboarding phase to increase service adoption and stickiness.
+
+  5. Encourage Automatic Payments: Offer discounts for customers who switch from electronic check to automatic payment methods (bank transfer or credit card).
+
+  6. Implement a Loyalty Program: Reward long-tenure customers with exclusive benefits, discounts, or priority service to reinforce their loyalty.
+
+  7. Targeted Retention for High-Value Customers: Identify customers with high monthly charges and offer personalized retention packages before they reach the decision to churn.
+
+4. MODEL PERFORMANCE SUMMARY
+----------------------------------------
+  Best Model:           Logistic Regression
+  F1 Score:             0.6763
+  Test Accuracy:        0.6650
+  Precision:            0.6573
+  Recall:               0.6963
+
+  Comparison:
+    Logistic Regression        F1: 0.6763  Acc: 0.6650
+    Random Forest              F1: 0.6488  Acc: 0.6473
+    Decision Tree              F1: 0.6188  Acc: 0.6004
+
+============================================================
+END OF REPORT
+============================================================
